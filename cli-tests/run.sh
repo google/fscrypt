@@ -261,7 +261,8 @@ for i in ${!PREREQ_CMDS[*]}; do
 	if ! type -P "${PREREQ_CMDS[$i]}" > /dev/null; then
 		cat 1>&2 << EOF
 ERROR: You must install the '${PREREQ_PKGS[$i]}' package to run these tests.
-       Try a command like 'sudo apt-get install ${PREREQ_PKGS[$i]}'.
+       Try a command like 'sudo apt-get install ${PREREQ_PKGS[$i]}'
+       or 'sudo zypper install ${PREREQ_PKGS[$i]}'.
 EOF
 		exit 1
 	fi
