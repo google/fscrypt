@@ -100,6 +100,11 @@ On Ubuntu, the following command installs the needed packages:
 sudo apt-get install clang-format shellcheck e2fsprogs expect keyutils
 ```
 
+On openSUSE, the following command installs the needed packages:
+```
+sudo zypper install clang-tools ShellCheck e2fsprogs expect keyutils
+```
+
 ### Running Integration Tests
 
 Running `make test` will build each package and run the unit tests, but will

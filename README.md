@@ -233,6 +233,7 @@ information about each of the commands.
     Install them with the appropriate package manager:
     - Debian/Ubuntu: `sudo apt install libpam0g-dev`
     - Red Hat: `sudo yum install pam-devel`
+    - SLES/openSUSE: `sudo zypper install pam-devel`
     - Arch: [`pam`](https://www.archlinux.org/packages/core/x86_64/pam/)
       package (usually installed by default)
 
